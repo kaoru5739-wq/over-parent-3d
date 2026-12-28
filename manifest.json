@@ -1,0 +1,11 @@
+{
+  "name": "OVER-PARENT 3D",
+  "short_name": "OVER-PARENT",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "ja",
+  "background_color": "#232a4d",
+  "theme_color": "#232a4d"
+}
