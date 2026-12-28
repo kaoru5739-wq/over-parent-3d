@@ -1,5 +1,5 @@
 // 中身を更新してアップロードするたびに、番号を上げる
-const CACHE_NAME = 'over-parent-v1';
+const CACHE_NAME = 'over-parent-v2';
 // アイコンを追加したら './icon-180.png', './icon-512.png' をここに足す
 const FILES = ['./', './index.html', './manifest.json'];
 const LIBS = ['cdnjs.cloudflare.com', 'fonts.googleapis.com', 'fonts.gstatic.com'];
